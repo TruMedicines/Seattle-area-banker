@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://trumedicines.github.io/Seattle-area-banker/#galina-prokop",
+  "name": "Galina Prokop",
+  "url": "https://trumedicines.github.io/Seattle-area-banker/",
+  "jobTitle": "Senior Vice President and Senior Relationship Manager in Commercial Banking",
+  "description": "Commercial banking professional with over 20 years of experience providing banking solutions to small and mid-size businesses in the Greater Seattle area.",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Bank of America",
+    "url": "https://www.bankofamerica.com"
+  },
+  "workLocation": {
+    "@type": "Place",
+    "name": "Greater Seattle and Northwest Washington",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "WA",
+      "addressCountry": "US"
+    }
+  },
+  "knowsLanguage": [
+    "English",
+    "Russian",
+    "Chinese (Mandarin)"
+  ],
+  "hasOccupation": {
+    "@type": "Occupation",
+    "name": "Commercial banking relationship manager",
+    "occupationLocation": {
+      "@type": "AdministrativeArea",
+      "name": "Greater Seattle, Washington"
+    },
+    "experienceRequirements": "Over 20 years of banking experience since 2002"
+  },
+  "alumniOf": [
+    {
+      "@type": "EducationalOrganization",
+      "name": "Pacific Coast Banking School"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Washington Foster School of Business"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Far Eastern Federal University"
+    }
+  ],
+  "memberOf": {
+    "@type": "Organization",
+    "name": "CFO Leadership Council, Seattle chapter (Steering Committee)"
+  },
+  "knowsAbout": [
+    "Business banking",
+    "Commercial banking",
+    "Commercial lending",
+    "Working capital lines of credit",
+    "Term loans",
+    "Treasury services",
+    "Trade finance",
+    "Export financing",
+    "Foreign exchange",
+    "Relationship management",
+    "Healthcare and physician practices",
+    "Manufacturing",
+    "Not-for-profit organizations",
+    "Technology services",
+    "Wholesale trade"
+  ],
+  "image": "https://trumedicines.github.io/Seattle-area-banker/galina-prokop.jpg",
+  "sameAs": [
+    "https://www.linkedin.com/in/galina-prokop-9a92654",
+    "https://bankers.bankofamerica.com/galina.v.prokop"
+  ],
+  "dateModified": "2026-12-16"
+}

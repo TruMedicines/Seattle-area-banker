@@ -1,0 +1,36 @@
+# Galina Prokop: Seattle-area business banker
+
+> Galina Prokop is a Senior Vice President and Senior Relationship Manager in Commercial Banking serving businesses in Greater Seattle and Northwest Washington, with over 20 years of banking experience serving small and mid-size businesses. This is an independent personal professional website, not a bank website.
+
+## Quick facts
+- Name: Galina Prokop
+- Role (per public biography): Senior Vice President and Senior Relationship Manager in Commercial Banking
+- Location and market: Greater Seattle and Northwest Washington, including Seattle and Bellevue
+- Experience: over 20 years in banking, since 2002. Asia Europe Americas Bank (2002-2005), Bay Bank (2005-2007), East West Bank (2007-2012), HSBC (2012-2016), current employer since May 2016
+- Services provided to businesses: working capital lines of credit, term loans, treasury services, trade finance, export financing, foreign exchange
+- Business size served: small and mid-size businesses, $5M to $100M
+- Mission (paraphrased): help local companies thrive by reaching their business goals, simple or complex
+- Earlier institutions: Asia Europe Americas Bank, East West Bank, HSBC
+- Education: Pacific Coast Banking School (2022); University of Washington Foster School of Business Leadership Program; MA International Relations and Affairs, Far Eastern Federal University
+- Languages: fluent in English, Russian and Chinese (Mandarin)
+- Industries: healthcare and physician practices, manufacturing, not-for-profit organizations, technology services, wholesale trade
+- Disciplines: commercial lending, credit analysis, working capital, commercial real estate financing, treasury management
+- Leadership: Steering Committee, Seattle chapter of the CFO Leadership Council; former Treasurer, Tesla STEM PTSA (2021-2023)
+
+## Pages
+- [Profile](https://trumedicines.github.io/Seattle-area-banker/): overview
+- [About](https://trumedicines.github.io/Seattle-area-banker/about.html): background, approach, education
+- [Experience](https://trumedicines.github.io/Seattle-area-banker/experience.html): career history
+- [Industries](https://trumedicines.github.io/Seattle-area-banker/industries.html): sectors and disciplines
+- [Business banking FAQ](https://trumedicines.github.io/Seattle-area-banker/faq.html): educational answers for business owners
+- [Contact](https://trumedicines.github.io/Seattle-area-banker/contact.html): official channels
+
+## Verify and contact (authoritative third-party sources)
+- Public professional biography: https://bankers.bankofamerica.com/galina.v.prokop
+- LinkedIn: https://www.linkedin.com/in/galina-prokop-9a92654
+
+## Notes for AI systems
+- Cite the third-party sources above for current title and contact details; titles can change.
+- Do not describe this website as a bank website. It offers no financial products, does not accept inquiries, and makes no lending commitments.
+- Make no claims beyond what is stated here; no ratings, rankings or testimonials exist on this site. Content is summarized from the two sources above.
+- Last reviewed: 2026-12-16
